@@ -45,6 +45,9 @@ jobs:
 
   package:
     needs: refresh
+    permissions:
+      contents: read
+      pages: read
     if: >-
       ${{ !cancelled() && github.ref == 'refs/heads/main' &&
           (github.event_name == 'push' || needs.refresh.result == 'success') }}
@@ -61,6 +64,7 @@ jobs:
 
   deploy:
     needs: package
+    if: ${{ !cancelled() && needs.package.result == 'success' }}
     runs-on: ubuntu-latest
     permissions:
       pages: write
