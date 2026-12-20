@@ -30,8 +30,6 @@ jobs:
           node-version: 24
           package-manager-cache: false
       - name: Update public counters
-        env:
-          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: node scripts/refresh.mjs
       - name: Save the weekly snapshot
         run: |
