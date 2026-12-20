@@ -1,13 +1,29 @@
-# 术力口XYZ
+<p align="center">
+  <a href="https://caipeilan.github.io/Vocaloid_XYZ/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="readme/logo-dark.svg">
+      <img src="readme/logo.svg" alt="术力口XYZ" width="224">
+    </picture>
+  </a>
+</p>
 
-一张可以旋转、缩放和切换坐标轴的术力口 P 主地图。搜索创作者，按曲风、听感、内容、出道年份或热度探索相近的 P 主。支持中文、英语、日本語和 한국어。
+<p align="center">
+  <strong><a href="https://caipeilan.github.io/Vocaloid_XYZ/">进入XYZ↗</a></strong>　·　中文 / English / 日本語 / 한국어
+</p>
 
-在介绍页中选择一条轴，再点主要特征，即可替换该轴。点击「一键改坐标轴」可同时使用排名靠前的特征。
+**术力口XYZ** 是一个为术力口民而做的粉丝向小网站，把上千位Vocaloid制作人放在了同一张地图上。
 
-## 资料
+搜一位你喜欢的P主，切换坐标轴，发现更多曲风、听感或主题相近的创作者吧！
 
-制作人及曲目信息取自 [VocaDB](https://vocadb.net/)，按 [VocaDB 数据许可](https://wiki.vocadb.net/docs/license) 整理、筛选和计算。坐标是根据公开标签和资料估算的特征分。部分出道年份以最早收录的原创曲估算。活动状态描述该创作名义的公开动态。
+<p align="center">
+  <a href="readme/map.png"><img src="readme/map.png" width="49%" alt="日间二维地图，以 wowaka 为中心"></a>
+  <a href="readme/producer.png"><img src="readme/producer.png" width="49%" alt="夜间三维地图，查看 DECO*27 的代表作和关联 P 主"></a>
+</p>
 
-头像、视频封面、专辑图和平台标志归各自权利人所有。字体许可见站内项目介绍，图标许可见 [Lucide](site/lucide-license.txt)。
+### 版权与许可
 
-播放量按周更新。各平台取数时间可能不同，读取失败时沿用上一次成功采集的记录。资料纠错、图片处理或其他反馈可联系 [蔡佩兰](https://space.bilibili.com/29285623) 或 [@caipeilan](https://x.com/caipeilan)。
+制作人及曲目资料整理自 [VocaDB](https://vocadb.net/)，遵循 [CC BY 署名许可](https://wiki.vocadb.net/docs/footer/license)。头像、封面及平台标志的版权归各自权利人所有。
+
+字体采用 [SIL OFL 1.1](https://openfontlicense.org/)，界面图标采用 [Lucide 的 ISC 与 MIT 许可](site/lucide-license.txt)。
+
+**作者 · 蔡佩兰**　[Bilibili](https://space.bilibili.com/29285623) · [X / @caipeilan](https://x.com/caipeilan)
