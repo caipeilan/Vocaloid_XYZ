@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#15cdb3" />
     <title>术力口XYZ · Vocaloid Producer Map</title>
-    <link rel="icon" href="./assets/mark-DF4AotrJ.svg" />
-    <script type="module" crossorigin src="./assets/index-B7rZbE6t.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BhNndx_m.css">
+    <link rel="icon" href="./assets/mark-DF4AotrJ.svg" />
+    <script type="module" crossorigin src="./assets/index-DdfBjvMV.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D5fV93gw.css">
   </head>
   <body class="booting">
     <div id="intro" aria-label="术力口XYZ">
@@ -77,11 +77,20 @@
         </div>
         <div class="orient"><canvas width="184" height="184" role="img"></canvas></div>
         <div class="navtools">
+          <button type="button" class="flight-toggle"><i data-lucide="plane"></i><span></span></button>
           <button data-ic="move"><i data-lucide="move"></i></button
           ><button data-ic="rotate"><i data-lucide="rotate-3d"></i></button>
           <button data-ic="less"><i data-lucide="minus"></i></button><button data-ic="zoom">100%</button
           ><button data-ic="more"><i data-lucide="plus"></i></button>
           <button data-ic="home"><i data-lucide="scan"></i></button>
+        </div>
+        <div class="flight-input">
+          <div class="flight-stick" role="group"><span></span></div>
+          <div class="flight-rise">
+            <button type="button"><i data-lucide="chevrons-up"></i></button>
+            <button type="button"><i data-lucide="chevrons-down"></i></button>
+          </div>
+          <div class="flight-hint"></div>
         </div>
         <aside inert aria-labelledby="artist-name">
           <div class="rail">
@@ -100,6 +109,6 @@
           </div>
         </aside>
       </section>
-    </main>
+    </main>
   </body>
 </html>
